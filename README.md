@@ -16,6 +16,29 @@ I build AI products end to end: the backend, the mobile and web apps, and the mo
 > Both live in private company repositories, so they do not show up in the list below.
 > They account for most of the 10,000+ contributions on my graph, and I am happy to walk through the architecture in an interview.
 
+## Live demos
+
+Two team projects, hosted as static previews. Sign-in, payments and other backend features are switched off.
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="https://edizcaganuysal.github.io/Cloze/"><img src="cloze-preview.jpg" alt="Cloze landing page" /></a>
+<br />
+<b><a href="https://edizcaganuysal.github.io/Cloze/">Cloze</a></b>
+<br />
+Product site for a real-time copilot for live sales calls. Next.js, Tailwind CSS.
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://edizcaganuysal.github.io/rooma/"><img src="rooma-preview.jpg" alt="Rooma landing page" /></a>
+<br />
+<b><a href="https://edizcaganuysal.github.io/rooma/">Rooma</a></b>
+<br />
+Student housing marketplace with search, filters, listing pages and a map view. Next.js, Tailwind CSS.
+</td>
+</tr>
+</table>
+
 ## Featured work
 
 | Project | What it is | Highlights | Code |
@@ -24,8 +47,8 @@ I build AI products end to end: the backend, the mobile and web apps, and the mo
 | **Datemax** | Research-based dating advice app for web, Android and iOS | Launched in 12 weeks from one React Native codebase. RAG over 16 books, Stripe and RevenueCat subscriptions | Private |
 | **Haptic Vision** | Desktop app that turns any screen into a tactile display for blind users | Real-time macOS screen capture at 36 ms per frame, offline voice commands, CI/CD for the team | Team repo |
 | **BlindSpot** | Fraud detection system built at GenAI Genesis 2026 for TD Bank's fraud challenge | 6 AI agents score every transaction in real time. Claude, FastAPI, Next.js | [Repo](https://github.com/mertalitercan/blind-spot-hackathon) |
-| **Cloze** | Real-time copilot for live sales calls | Twilio Media Streams, live transcription, RAG with pgvector, NestJS, Next.js | [Repo](https://github.com/edizcaganuysal/Cloze) |
-| **Rooma** | Student housing marketplace | Next.js, Express, PostgreSQL, Redis, Stripe | [Repo](https://github.com/kaan7305/rooma) |
+| **Cloze** | Real-time copilot for live sales calls | Twilio Media Streams, live transcription, RAG with pgvector, NestJS, Next.js | [Live](https://edizcaganuysal.github.io/Cloze/) · [Repo](https://github.com/edizcaganuysal/Cloze) |
+| **Rooma** | Student housing marketplace | Next.js, Express, PostgreSQL, Redis, Stripe | [Live](https://edizcaganuysal.github.io/rooma/) · [Repo](https://github.com/kaan7305/rooma) |
 | **AI phone receptionist** | Real-time voice agent that answers a hotel's phone | Twilio, OpenAI Realtime, Node.js | [Repo](https://github.com/castrumai/seagardenkas-voice-agent) |
 | **Exam grading API** | Generates and grades exams from course PDFs | FastAPI, OpenAI, Supabase | [Repo](https://github.com/castrumai/examapi) |
 
