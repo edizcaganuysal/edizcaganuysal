@@ -34,7 +34,7 @@ Product site for a real-time copilot for live sales calls. Next.js, Tailwind CSS
 <br />
 <b><a href="https://edizcaganuysal.github.io/rooma/">Rooma</a></b>
 <br />
-Student housing marketplace with search, filters, listing pages and a map view. Next.js, Tailwind CSS.
+Student housing marketplace with smart search, filters and listing pages. Next.js, Tailwind CSS.
 </td>
 </tr>
 </table>
